@@ -1,0 +1,10 @@
+Images
+deathscreen.gif - https://gifdb.com/gif/black-screen-no-signal-television-d07enjjgj8asl26n.html
+winscreen.gif - https://www.textstudio.com/word-logos/animated/victory-16421
+
+Music
+backgroundMusic.wav - https://uppbeat.io/similar/kevin-macleod/blippy-trance
+boom.wav - https://pixabay.com/de/sound-effects/search/boom/
+eat.wav - https://pixabay.com/sound-effects/retro-video-game-coin-pickup-38299/
+rauschen.wav - https://pixabay.com/de/sound-effects/metalriff1-105493/
+win.wav - https://pixabay.com/sound-effects/search/victory%20fanfare/

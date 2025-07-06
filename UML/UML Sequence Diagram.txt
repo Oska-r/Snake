@@ -1,0 +1,42 @@
+title spawnFood-BigFood
+
+participant "game : Game" as g
+participant "world : World" as w
+participant "food : Food" as f
+participant "gui : Gui" as gui
+participant "grid : Grid" as grid
+
+activate g
+
+g->w : getLength()
+activate w
+w--> g : worldLength : int
+deactivate w
+
+g->f : BigFood (ran_coords : int [2] , Color.Magenta, points : Color , points : int , points : int )
+activate f
+f-->g : food : BigFood
+deactivate f
+
+g->g :foodCollidesSnake()
+
+g->f : getColor()
+activate f
+f-->g : foodColor : Color
+deactivate f
+
+
+g->gui : drawBox(ran_x : int , ran_y : int , foodColor : Color)
+activate gui
+
+gui -> grid : addSquare(xCoordinate : int , yCoordinate : int , color : Color)
+activate grid
+grid-->gui :  
+deactivate grid
+
+gui -> grid : repaint()
+activate grid
+grid --> gui :
+deactivate grid
+
+gui--> g : 
